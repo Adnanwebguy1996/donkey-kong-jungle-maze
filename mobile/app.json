@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Donkey Kong Jungle Maze",
+    "slug": "donkey-kong-jungle-maze",
+    "owner": "adnan1996webman",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.adnanwebguy.donkeykongjunglemaze",
+      "versionCode": 1
+    },
+    "extra": {
+      "eas": {
+        "projectId": "f2886bb2-969b-4b12-ab53-ece15f1429d7"
+      }
+    }
+  }
+}
