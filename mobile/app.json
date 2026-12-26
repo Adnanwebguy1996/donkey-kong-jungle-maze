@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Jungle Maze Adventure",
+    "slug": "jungle-game-2026",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "../icon-512.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#14532d",
+        "foregroundImage": "../icon-512.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.adnan1996webman.junglemaze",
+      "versionCode": 1
+    },
+    "web": {
+      "favicon": "../icon-192.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7645bea5-0c4b-4456-b5bf-3efcb3cacdc0"
+      }
+    }
+  }
+}
