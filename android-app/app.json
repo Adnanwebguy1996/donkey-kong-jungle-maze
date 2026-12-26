@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "Jungle Maze Adventure",
+    "slug": "jungle-game-2026",
+    "version": "1.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.adnan1996webman.junglemaze",
+      "versionCode": 2,
+      "softwareKeyboardLayoutMode": "pan"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "7645bea5-0c4b-4456-b5bf-3efcb3cacdc0"
+      }
+    },
+    "owner": "adnan1996webmans-team"
+  }
+}
